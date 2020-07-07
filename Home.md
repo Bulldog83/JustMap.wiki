@@ -17,10 +17,10 @@ To add custom skin for the map it need to:
 ### skin_data.json
 This file must contains the your skin's params:
 * "name": String. Skin's display name;
-* "shape": String. Skin's shape. Possible values: 'round' ('circle'), 'square', 'universal';
+* "shape": String (optional, default: `universal`). Skin's shape. Possible values: 'round' ('circle'), 'square', 'universal';
 * "width": Integer. Skin's width;
 * "height": Integer. Skin's height;
 * "border": Integer. Skin's border thickness;
-* "resizable": Boolean. If `true` skin will be stretched to the map size;
-* "repeating": Boolean. If `true` and "resizable": `false` for skin render will be duplicates skin border side part. If "resizable": `true`, it will be stretches skin to the map size and duplicates the longest side texture (for Big Map mode);
+* "resizable": Boolean (optional, default: `false`). If `true` skin will be stretched to the map size;
+* "repeating": Boolean (otional, default: `false`). If `true` and "resizable": `false` for skin render will be duplicates skin border side part. If "resizable": `true`, it will be stretches skin to the map size and duplicates the longest side texture (for Big Map mode);
 * "texture_type": String. Possible values: 'image', 'source'. For the "texture_type": "source" uses existing texture image. For "texture_type": "image" uses image file from skin's folder;
