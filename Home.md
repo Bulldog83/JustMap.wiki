@@ -12,7 +12,7 @@ Example: `assets/minecraft/textures/minimap/entities/creeper.png`.
 ## Map Skin API
 To add custom skin for the map it need to:
 1. Create folder for a skin in the `config/justmap/skins/`directory;
-2. Add to the skin's folder file `skin_data.json`, which contains your skin params.
+2. Add to the skin's folder file `skin_data.json`, which contains your skin params;
 3. Place (if necessary) to the skin's folder a skin image file in the '.png' format.
 ### skin_data.json
 This file must to contain the your skin's params:
