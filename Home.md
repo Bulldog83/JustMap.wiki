@@ -4,7 +4,7 @@
 ## Map Icons API
 ### For users:
 To add your custom mob's icon for map, you just need to place `<icon_name>.png` image file to the `./config/justmap/icons/<mod_name>` folder.
-Where 'icon_name' is the mob's 'id' in the game.  
+Where `icon_name` is the mob's `id` in the game.  
 Example: `config/justmap/icons/minecraft/creeper.png`.
 ### For other mods:
 To add icons for mobs from your mod, place `<mob_id>.png` image file to the `assets/<mod_id>/textures/minimap/entities/` folder of your mod.  
