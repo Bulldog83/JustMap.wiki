@@ -1,6 +1,6 @@
 # Map Skin API and Map Icons API
-* [Map Icons API](https://github.com/Bulldog83/JustMap/wiki/wiki#map-icons-api)
-* [Map Skin API](https://github.com/Bulldog83/JustMap/wiki/wiki#map-skin-api)
+* [Map Icons API](https://github.com/Bulldog83/JustMap/wiki#map-icons-api)
+* [Map Skin API](https://github.com/Bulldog83/JustMap/wiki#map-skin-api)
 ## Map Icons API
 ### For users:
 To add your custom mob's icon for map, you just need to place `<icon_name>.png` image file to the `./config/justmap/icons/<mod_name>` folder.
